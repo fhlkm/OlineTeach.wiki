@@ -1,9 +1,6 @@
 Online Teach 第一个版本有两层目录结构
 
-* Chapters/章节结构
-** 视频信息
-进入app之后，ListView显示所有章节的信息
-
+* Chapters/章节结构: 进入app之后，ListView显示所有章节的信息
 ** 视频信息
 点击ListView的某一个item会进入到detail 页面。 detail 页面有三部分组成：视频，视频description,视频切换按钮（最下方，因为每一章可能有许多视频组成）。 并且每一章除了有视频之外有可能是纯文本的课件与Quiz.
 
