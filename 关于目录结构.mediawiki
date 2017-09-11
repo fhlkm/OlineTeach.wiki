@@ -1,6 +1,7 @@
 Online Teach 第一个版本有两层目录结构
 
 * Chapters/章节结构
+** 视频信息
 进入app之后，ListView显示所有章节的信息
 
 ** 视频信息
